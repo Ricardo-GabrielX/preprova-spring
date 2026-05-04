@@ -1,4 +1,4 @@
-package ricardogabriel.com.preprova.Controller;
+package ricardogabriel.com.preprova.controller;
 
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -12,7 +12,6 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestParam;
 
 
 @RestController
@@ -42,7 +41,7 @@ public class FuncionarioController {
                 .orElse(null);
     }
 
-    @PostMapping("/add")
+    @PostMapping
     public String adicionarFuncionario(@RequestBody Funcionario funcionario) {
         funcionarios.add(funcionario);
         return "Funcionário adicionado com sucesso!";
